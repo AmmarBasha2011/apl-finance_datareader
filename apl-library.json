@@ -1,0 +1,20 @@
+{
+  "name": "finance_datareader",
+  "package": "finance-datareader",
+  "version": "1.0.0",
+  "title": "مكتبة finance_datareader — مكتبة FinanceDataReader للغة APL للغة APL",
+  "description": "مكتبة FinanceDataReader للغة APL. كلمات عربية للغة APL تلف حزمة FinanceDataReader.",
+  "entry": "finance_datareader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "finance-datareader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "finance_datareader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-finance_datareader"
+}
